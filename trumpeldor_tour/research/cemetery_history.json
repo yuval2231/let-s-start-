@@ -1,0 +1,102 @@
+{
+  "name": "בית הקברות טרומפלדור — היסטוריה",
+  "verification_note": "כל עובדה מסומנת: ✓ מאומת | ~ שנוי במחלוקת | ? מסורת/אגדה",
+
+  "founded": {
+    "value": "חשוון תרס\"ג — 1902",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_trumpeldor_cemetery"
+  },
+  "location": {
+    "value": "רחוב טרומפלדור, תל אביב",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_trumpeldor_cemetery"
+  },
+  "size": {
+    "value": "כ-10.6 דונם, כ-5,400 קברים",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_trumpeldor_cemetery"
+  },
+
+  "short_description": "בית הקברות טרומפלדור, המכונה 'בית העלמין הישן', הוא הבית הקברות הראשון בתל אביב [✓ src_wiki_trumpeldor_cemetery]. הוקם ב-1902 בגלל מגיפת הכולרה [✓ src_wiki_trumpeldor_cemetery], שש שנים לפני ייסוד תל אביב [✓ src_wiki_tel_aviv_founding].",
+
+  "tour_speech": "לפני שהייתה תל אביב — היה בית הקברות הזה.\n\nשנת 1902. יפו. מגיפת הכולרה [✓ src_wiki_trumpeldor_cemetery]. אנשים מתים. בית הקברות היהודי הישן ביפו — בלב אזור בנוי, לא מתאים לעוד קברים. שמעון רוקח, ממנהיגי הקהילה [✓ src_wiki_rokach], מנהל משא ומתן עם השלטונות העות'מאניים ורוכש חלקה בחולות — מחוץ לעיר [✓ src_wiki_trumpeldor_cemetery]. שם נקברים הראשונים.\n\nשש שנים אחר כך, ב-1909, מגיעות 66 משפחות מיפו, שמות גורל, ובונות 'אחוזת בית' — עיר שתהיה תל אביב [✓ src_wiki_tel_aviv_founding]. בית הקברות שהוקם בחולות עומד כבר שם. העיר תגדל סביבו [✓ src_wiki_trumpeldor_cemetery].\n\nהשם 'טרומפלדור' נקרא על שם יוסף טרומפלדור — גיבור תל חי שנפל ב-1920 [✓ src_wiki_trumpeldor]. שמו ניתן לרחוב, ומשם לבית הקברות [✓ src_wiki_trumpeldor_cemetery].\n\nבשנים 2009-2011 עבר בית הקברות שיקום גדול [✓ src_wiki_trumpeldor_cemetery]: כ-2,000 מצבות שופצו, תועדו כל 5,400 המצבות, חומת הכורכר שופצה [✓ src_wiki_trumpeldor_cemetery].",
+
+  "renovation_2009_2011": {
+    "description": "במסגרת חגיגות מאה שנה לתל אביב, בוצע שיקום בית הקברות. תועדו כל 5,400 המצבות, כ-2,000 מהן שופצו, חודשו קטעים בחומת הכורכר, הוקמו שבילים וגשרים קטנים, והותקנו תשתיות חדשות, שלטים ואמצעי תאורה.",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_trumpeldor_cemetery"
+  },
+
+  "notable_graves": [
+    {"name": "חיים נחמן ביאליק", "role": "משורר לאומי", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "אחד העם (אשר גינצברג)", "role": "הוגה דעות ציוני", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "מקס נורדאו", "role": "ממייסדי התנועה הציונית", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "מאיר דיזנגוף", "role": "ראש העיר הראשון", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "חיים ארלוזורוב", "role": "מנהיג שנרצח 1933", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "יוסף חיים ברנר", "role": "סופר", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "שאול טשרניחובסקי", "role": "משורר ורופא", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "משה שרת", "role": "ראש ממשלה שני", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "דב הוז", "role": "מייסד הגנה ותעופה", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "אליהו גולומב", "role": "מייסד ההגנה", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "שמעון רוקח", "role": "מייסד נווה צדק ורוכש הקרקע", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "אריק איינשטיין", "role": "זמר", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "שושנה דמארי", "role": "זמרת", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "נחום גוטמן", "role": "צייר", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"},
+    {"name": "ראובן רובין", "role": "צייר", "status": "✓ מאומת", "source_ref": "src_wiki_trumpeldor_cemetery"}
+  ],
+
+  "surprising_facts": [
+    {
+      "fact": "בית הקברות נוסד שש שנים לפני ייסוד תל אביב — הוא קדם לעיר",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_trumpeldor_cemetery"
+    },
+    {
+      "fact": "שמו של בית הקברות נגזר משם הרחוב — רחוב טרומפלדור — שנקרא על שם יוסף טרומפלדור גיבור תל חי",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_trumpeldor_cemetery"
+    },
+    {
+      "fact": "ב-2011 תועדו לראשונה כל 5,400 המצבות בבית הקברות",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_trumpeldor_cemetery"
+    }
+  ],
+
+  "questions_to_ask": [
+    "מה מספר לנו בית הקברות על מי הייתה תל אביב?",
+    "מדוע חשוב לשמור על בתי קברות ולתעד אותם?"
+  ],
+
+  "sources": [
+    {
+      "id": "src_wiki_trumpeldor_cemetery",
+      "fact": "שנת הייסוד (1902), גודל (10.6 דונם, 5,400 קברים), רחוב טרומפלדור, שיקום 2009-2011, רשימת הנקברים, מגיפת הכולרה כרקע להקמה",
+      "source": "ויקיפדיה העברית — בית הקברות טרומפלדור",
+      "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%98%D7%A8%D7%95%D7%9E%D7%A4%D7%9C%D7%93%D7%95%D7%A8",
+      "type": "ויקיפדיה"
+    },
+    {
+      "id": "src_wiki_tel_aviv_founding",
+      "fact": "ייסוד תל אביב 1909 — 66 המשפחות",
+      "source": "ויקיפדיה העברית — תל אביב",
+      "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+      "type": "ויקיפדיה"
+    },
+    {
+      "id": "src_wiki_trumpeldor",
+      "fact": "יוסף טרומפלדור — גיבור תל חי, נפל 1920, שמו ניתן לרחוב ולבית הקברות",
+      "source": "ויקיפדיה העברית — יוסף טרומפלדור",
+      "url": "https://he.wikipedia.org/wiki/%D7%99%D7%95%D7%A1%D7%A3_%D7%98%D7%A8%D7%95%D7%9E%D7%A4%D7%9C%D7%93%D7%95%D7%A8",
+      "type": "ויקיפדיה"
+    },
+    {
+      "id": "src_wiki_rokach",
+      "fact": "שמעון רוקח — רכש את הקרקע לבית הקברות",
+      "source": "ויקיפדיה העברית — שמעון רוקח",
+      "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%A8%D7%95%D7%A7%D7%97",
+      "type": "ויקיפדיה"
+    }
+  ]
+}

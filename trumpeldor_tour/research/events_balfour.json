@@ -1,0 +1,94 @@
+{
+  "event_name": "הצהרת בלפור — 1917",
+  "verification_note": "כל עובדה מסומנת: ✓ מאומת | ~ שנוי במחלוקת | ? מסורת/אגדה",
+
+  "date": {
+    "value": "2 בנובמבר 1917",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_balfour"
+  },
+  "location": {
+    "value": "לונדון, ממשלת בריטניה",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_balfour"
+  },
+
+  "short_description": "הצהרת בלפור היא מכתב שנשלח ב-2 בנובמבר 1917 מלורד ארתור בלפור, שר החוץ הבריטי, אל לורד וולטר רוטשילד, מנהיג הקהילה היהודית בבריטניה [✓ src_wiki_balfour]. המכתב הכריז על 'תמיכה בריטית בהקמת בית לאומי לעם היהודי בארץ ישראל' [✓ src_wiki_balfour]. הוא נחשב לאחד המסמכים החשובים בתולדות הציונות.",
+
+  "full_text_excerpt": {
+    "value": "His Majesty's Government view with favour the establishment in Palestine of a national home for the Jewish people, and will use their best endeavours to facilitate the achievement of this object, it being clearly understood that nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities in Palestine...",
+    "status": "✓ מאומת — הטקסט המלא מופיע בויקיפדיה ובארכיונים",
+    "source_ref": "src_wiki_balfour"
+  },
+
+  "tour_speech": "שנת 1917. בזמן שהטורקים מגרשים את תושבי תל אביב [✓ src_wiki_expulsion_1917] — ממש באותה שנה — ניצחון דיפלומטי אדיר מתרחש בלונדון.\n\n2 בנובמבר 1917. לורד בלפור, שר החוץ הבריטי, שולח מכתב לרוטשילד: 'ממשלת הוד מלכותה רואה בעין יפה הקמת בית לאומי לעם היהודי בארץ ישראל' [✓ src_wiki_balfour].\n\nמכתב אחד — מהפכה. לראשונה, מעצמה גדולה מכירה בזכות היהודים לארץ ישראל.\n\nמי עמד מאחורי ההצהרה? חיים ויצמן, כימאי יהודי שעבד לטובת הצי הבריטי במלחמה ופגש את בלפור [✓ src_wiki_weizmann]. ונחום סוקולוב, שנתן לתל אביב את שמה [✓ src_wiki_sokolov].\n\nאבל שימו לב: ההצהרה אמרה 'בית לאומי' — לא 'מדינה'. ואמרה גם: 'שלא ייפגעו הזכויות האזרחיות והדתיות של הקהילות הלא-יהודיות בארץ ישראל' [✓ src_wiki_balfour]. הסתירה הזו — בין ההבטחה לציונים לבין ההבטחה לערבים — נשאה את זרעי הסכסוך הבא.",
+
+  "for_children": "ב-1917, בריטניה — מדינה חזקה מאוד — אמרה ליהודים: 'אנחנו חושבים שמגיע לכם בית בארץ ישראל' [✓ src_wiki_balfour]. זה היה חשוב מאוד, כי עד אז אף מדינה גדולה לא אמרה משהו כזה. זה נקרא 'הצהרת בלפור'.",
+
+  "for_adults": "הצהרת בלפור היא מסמך שנולד מהתכנסות אינטרסים: הבריטים רצו סיוע יהודי-אמריקני במלחמה, הציונים רצו הכרה. ויצמן וסוקולוב ניהלו מו\"מ מתוחכם [✓ src_wiki_balfour]. הניסוח 'בית לאומי' (לא 'מדינה') היה מכוון — ושאלת הפרשנות ליוותה את כל השנים שאחריה [✓ src_wiki_balfour].",
+
+  "surprising_facts": [
+    {
+      "fact": "נחום סוקולוב — שנתן לתל אביב את שמה — היה שותף מרכזי בהשגת ההצהרה",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_sokolov"
+    },
+    {
+      "fact": "ההצהרה ניתנה באותה שנה שבה גורשו יהודי תל אביב על ידי הטורקים",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_balfour"
+    },
+    {
+      "fact": "ההצהרה אמרה 'בית לאומי' — לא 'מדינה' — ניסוח מכוון שיצר עמימות",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_balfour"
+    }
+  ],
+
+  "questions_to_ask": [
+    "האם הבטחה של מדינה זרה מחייבת?",
+    "מה ההבדל בין 'בית לאומי' ל'מדינה' — ולמה זה השפיע על ההיסטוריה?"
+  ],
+
+  "connections_to_others": [
+    {
+      "person": "נחום סוקולוב",
+      "relation": "שחקן מרכזי בהשגת ההצהרה",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_sokolov"
+    },
+    {
+      "person": "גירוש תל אביב 1917",
+      "relation": "אותה שנה — 1917 — גם גירוש וגם הצהרת בלפור",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_balfour"
+    }
+  ],
+
+  "sources": [
+    {
+      "id": "src_wiki_balfour",
+      "source": "ויקיפדיה עברית — הצהרת בלפור",
+      "url": "https://he.wikipedia.org/wiki/הצהרת_בלפור",
+      "type": "ויקיפדיה"
+    },
+    {
+      "id": "src_wiki_weizmann",
+      "source": "ויקיפדיה עברית — חיים ויצמן",
+      "url": "https://he.wikipedia.org/wiki/חיים_ויצמן",
+      "type": "ויקיפדיה"
+    },
+    {
+      "id": "src_wiki_sokolov",
+      "source": "ויקיפדיה עברית — נחום סוקולוב",
+      "url": "https://he.wikipedia.org/wiki/נחום_סוקולוב",
+      "type": "ויקיפדיה"
+    },
+    {
+      "id": "src_wiki_expulsion_1917",
+      "source": "ויקיפדיה עברית — גירוש תל אביב 1917",
+      "url": "https://he.wikipedia.org/wiki/גירוש_תל_אביב_יפו_1917",
+      "type": "ויקיפדיה"
+    }
+  ]
+}

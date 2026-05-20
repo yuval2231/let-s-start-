@@ -1,0 +1,65 @@
+{
+  "event_name": "מגיפת הכולרה ביפו — 1902",
+  "verification_note": "כל עובדה מסומנת: ✓ מאומת | ~ שנוי במחלוקת | ? מסורת/אגדה",
+
+  "date": {
+    "value": "חשוון תרס\"ג / אוקטובר-נובמבר 1902",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_trumpeldor_cemetery"
+  },
+  "location": {
+    "value": "יפו וסביבתה",
+    "status": "✓ מאומת",
+    "source_ref": "src_wiki_trumpeldor_cemetery"
+  },
+
+  "short_description": "בשנת 1902 פגעה ביפו מגיפת כולרה [✓ src_wiki_trumpeldor_cemetery]. השלטונות העות'מאניים אסרו לקבור מתים יהודים בבית העלמין הישן ביפו [✓ src_wiki_trumpeldor_cemetery]. שמעון רוקח ניהל משא ומתן ורכש חלקה חדשה שהפכה לבית הקברות טרומפלדור [✓ src_wiki_trumpeldor_cemetery].",
+
+  "tour_speech": "בית הקברות הזה נולד ממגיפה.\n\nב-1902 פגעה ביפו מגיפת כולרה [✓ src_wiki_trumpeldor_cemetery]. כולרה הייתה בזמנה מחלה ממיתה — הסיבה הבקטריאלית (Vibrio cholerae) לא הייתה ידועה עדיין בחוגים הרפואיים של הארץ [~ הידע הרפואי בזמנו מוגבל; הגורם הבקטריאלי זוהה על ידי קוך ב-1883 אך לא יושם בכל מקום].\n\nהשלטונות העות'מאניים, שניהלו את ארץ ישראל, אסרו לקבור את נפגעי המגיפה בבית הקברות היהודי הישן ביפו [✓ src_wiki_trumpeldor_cemetery]. הסיבה — צפיפות וחשש ממידבק [✓ src_wiki_trumpeldor_cemetery].\n\nשמעון רוקח, שכבר ייסד את נווה צדק ב-1887 [✓ src_wiki_neve_tzedek], ניהל משא ומתן עם השלטונות ורכש חלקה חדשה [✓ src_wiki_trumpeldor_cemetery]. שם נקברו קורבני הכולרה הראשונים [✓ src_wiki_trumpeldor_cemetery].\n\nאז לא ידעו ששם, בחולות ההם, יהיה יום אחד בית הקברות של תל אביב הגדולה [? פרשנות].",
+
+  "for_children": "ב-1902 הייתה מחלה קשה ביפו שנקראת כולרה [✓ src_wiki_trumpeldor_cemetery]. היא הייתה מסוכנת מאוד. כדי שלא יהיה קרוב לבתים של אנשים בריאים, רוקח מצא מקום חדש — רחוק מהעיר — לקבור שם את האנשים שנפטרו [✓ src_wiki_trumpeldor_cemetery]. זה המקום שנהפך לבית הקברות שאנחנו עומדים בו עכשיו!",
+
+  "surprising_facts": [
+    {
+      "fact": "בית הקברות טרומפלדור נוסד בגלל מגיפת כולרה — לא בגלל תכנון מראש",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_trumpeldor_cemetery"
+    },
+    {
+      "fact": "הקברות הראשונים בבית הקברות הם של קורבני הכולרה",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_trumpeldor_cemetery"
+    }
+  ],
+
+  "questions_to_ask": [
+    "מדוע לדעתכם מגיפה מובילה לעתים להקמת מבנים חדשים?",
+    "בית קברות שנוסד מאסון — האם הוא נושא בתוכו את האסון הזה לנצח?"
+  ],
+
+  "connections_to_others": [
+    {
+      "person": "שמעון רוקח",
+      "relation": "שרכש את הקרקע ואפשר את הקמת בית הקברות",
+      "status": "✓ מאומת",
+      "source_ref": "src_wiki_trumpeldor_cemetery"
+    }
+  ],
+
+  "sources": [
+    {
+      "id": "src_wiki_trumpeldor_cemetery",
+      "fact": "הקמת בית הקברות בעקבות הכולרה 1902, האיסור העות'מאני, רכישת הקרקע על ידי רוקח",
+      "source": "ויקיפדיה העברית — בית הקברות טרומפלדור",
+      "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%AA_%D7%94%D7%A7%D7%91%D7%A8%D7%95%D7%AA_%D7%98%D7%A8%D7%95%D7%9E%D7%A4%D7%9C%D7%93%D7%95%D7%A8",
+      "type": "ויקיפדיה"
+    },
+    {
+      "id": "src_wiki_neve_tzedek",
+      "fact": "שמעון רוקח ייסד נווה צדק ב-1887",
+      "source": "ויקיפדיה העברית — נווה צדק",
+      "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%95%D7%95%D7%94_%D7%A6%D7%93%D7%A7",
+      "type": "ויקיפדיה"
+    }
+  ]
+}
